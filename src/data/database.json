@@ -1,0 +1,12 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "prince",
+      "email": "ppedhadiya6@g.com",
+      "phone": "8849734406",
+      "salary": "74185",
+      "address": "thoriyali , rajkot"
+    }
+  ]
+}
